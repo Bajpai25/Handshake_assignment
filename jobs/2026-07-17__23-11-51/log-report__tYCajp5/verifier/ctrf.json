@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784310141.9832845,
+            "stop": 1784310142.2002735
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_is_valid_json_object",
+                "status": "passed",
+                "duration": 0.004534452000029887,
+                "start": 1784310142.1008084,
+                "stop": 1784310142.1077027,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.004450241000085953,
+                "start": 1784310142.1090112,
+                "stop": 1784310142.1727147,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"Criterion 2: total_requests equals the number of non-empty log lines.\"\"\"\n        total, _, _ = expected_values()\n        got = load_report().get(\"total_requests\")\n>       assert got == total, f\"total_requests: expected {total}, got {got!r}\"\nE       AssertionError: total_requests: expected 6, got 7\nE       assert 7 == 6\n\n/tests/test_outputs.py:49: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.0024524660001361553,
+                "start": 1784310142.1739326,
+                "stop": 1784310142.1786597,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.0028315830001020004,
+                "start": 1784310142.1887102,
+                "stop": 1784310142.1932943,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_no_extra_keys",
+                "status": "passed",
+                "duration": 0.0021851969999033827,
+                "start": 1784310142.194326,
+                "stop": 1784310142.1980355,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
